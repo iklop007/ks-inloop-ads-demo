@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>快手内循环广告算法全景 Demo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FF5000'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif'%3E快%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand">
+      <span class="logo">快</span>
+      <div>
+        <div class="brand-name">快手商业化 · 内循环广告算法全景 Demo</div>
+        <div class="brand-sub">精排 · 迁移 · 图 · RL · LLM · Diffusion · 多模态 · 博弈论 —— 一次跑通</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span id="status-pill" class="pill pill-building">初始化中…</span>
+      <button id="btn-retrain" class="btn btn-outline" title="用新随机种子重新生成数据并训练全部模型">↻ 重新训练全部模型</button>
+    </div>
+  </header>
+  <nav id="tabbar"></nav>
+  <main id="main"></main>
+  <div id="toast-wrap"></div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

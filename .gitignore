@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统
+.DS_Store
+
+# 临时
+*.log
